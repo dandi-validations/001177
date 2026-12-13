@@ -1,0 +1,88 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:07:44,711 [    INFO] Validating 56 files
+2026-12-13 04:07:59,138 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:00,035 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:00,036 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:01,064 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:01,504 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:02,446 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:02,755 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:03,666 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:08:03,936 [    INFO] [1/56] sub-JFF/sub-JFF_ses-PPXopenField-JFF-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:04,766 [    INFO] [2/56] sub-D0/sub-D0_ses-PPXopenField-D0-day4_ecephys.nwb: 1 issue
+2026-12-13 04:08:05,870 [    INFO] [3/56] sub-D0/sub-D0_ses-SalineopenField-DO_ecephys.nwb: 1 issue
+2026-12-13 04:08:07,560 [    INFO] [4/56] sub-D0/sub-D0_ses-PPXopenField-D0-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:07,637 [    INFO] [5/56] sub-D0/sub-D0_ses-PPXopenField-D0-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:09,461 [    INFO] [6/56] sub-D0/sub-D0_ses-PPXopenField-D0-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:11,514 [    INFO] [7/56] sub-E5/sub-E5_ses-PPXopenField-E5-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:17,969 [    INFO] [8/56] sub-E5/sub-E5_ses-PPXopenField-E5-day4_ecephys.nwb: 1 issue
+2026-12-13 04:08:22,023 [    INFO] [9/56] sub-E5/sub-E5_ses-PPXopenField-E5-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:22,227 [    INFO] [10/56] sub-J0/sub-J0_ses-PPXopenField-J0-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:24,378 [    INFO] [11/56] sub-J0/sub-J0_ses-PPXopenField-J0-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:24,510 [    INFO] [12/56] sub-E5/sub-E5_ses-PPXopenField-E5-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:26,435 [    INFO] [13/56] sub-J0/sub-J0_ses-PPXopenField-J0-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:26,457 [    INFO] [14/56] sub-J0/sub-J0_ses-PPXopenField-J0-day4_ecephys.nwb: 1 issue
+2026-12-13 04:08:29,786 [    INFO] [15/56] sub-E0/sub-E0_ses-PPXopenField-E0-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:32,895 [    INFO] [16/56] sub-H1-3/sub-H1-3_ses-PPXopenField-H1-3-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:34,551 [    INFO] [17/56] sub-E0/sub-E0_ses-PPXopenField-E0-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:35,162 [    INFO] [18/56] sub-E0/sub-E0_ses-PPXopenField-E0-day4_ecephys.nwb: 2 issues
+2026-12-13 04:08:36,362 [    INFO] [19/56] sub-E0/sub-E0_ses-Saline-openField-E0_ecephys.nwb: 1 issue
+2026-12-13 04:08:36,925 [    INFO] [20/56] sub-H1-3/sub-H1-3_ses-PPXopenField-H1-3-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:38,662 [    INFO] [21/56] sub-H1-3/sub-H1-3_ses-SalineopenField-H1-3_ecephys.nwb: 1 issue
+2026-12-13 04:08:39,573 [    INFO] [22/56] sub-H1-3/sub-H1-3_ses-PPXopenField-H1-3-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:41,678 [    INFO] [23/56] sub-E0/sub-E0_ses-PPXopenField-E0-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:44,447 [    INFO] [24/56] sub-C9/sub-C9_ses-PPXopenField-C9-day1_ecephys.nwb: 5 issues
+2026-12-13 04:08:45,324 [    INFO] [25/56] sub-C9/sub-C9_ses-PPXopenField-C9-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:45,366 [    INFO] [26/56] sub-JFB/sub-JFB_ses-PPXopenField-JFB-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:50,463 [    INFO] [27/56] sub-D3-1/sub-D3-1_ses-PPXopenField-D3-1-day1_ecephys.nwb: 1 issue
+2026-12-13 04:08:54,610 [    INFO] [28/56] sub-D3-1/sub-D3-1_ses-PPXopenField-D3-1-day4_ecephys.nwb: 1 issue
+2026-12-13 04:08:56,238 [    INFO] [29/56] sub-D3-1/sub-D3-1_ses-PPXopenField-D3-1-day2_ecephys.nwb: 1 issue
+2026-12-13 04:08:56,251 [    INFO] [30/56] sub-D3-1/sub-D3-1_ses-PPXopenField-D3-1-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:58,424 [    INFO] [31/56] sub-N4/sub-N4_ses-PPXopenField-N4-day3_ecephys.nwb: 1 issue
+2026-12-13 04:08:59,619 [    INFO] [32/56] sub-N4/sub-N4_ses-PPXopenField-N4-day4_ecephys.nwb: 1 issue
+2026-12-13 04:09:00,478 [    INFO] [33/56] sub-C3-2/sub-C3-2_ses-PPXopenField-C3-2-day2_ecephys.nwb: 1 issue
+2026-12-13 04:09:01,679 [    INFO] [34/56] sub-H4-3/sub-H4-3_ses-PPXopenField-H4-3-day3_ecephys.nwb: 1 issue
+2026-12-13 04:09:05,387 [    INFO] [35/56] sub-C3-2/sub-C3-2_ses-PPXopenField-C3-2-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:06,994 [    INFO] [36/56] sub-H4-3/sub-H4-3_ses-PPXopenField-H4-3-day4_ecephys.nwb: 1 issue
+2026-12-13 04:09:07,024 [    INFO] [37/56] sub-H4-3/sub-H4-3_ses-PPXopenField-H4-3-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:07,422 [    INFO] [38/56] sub-H4-3/sub-H4-3_ses-SalineopenField-H4-3_ecephys.nwb: 1 issue
+2026-12-13 04:09:08,082 [    INFO] [39/56] sub-P4/sub-P4_ses-PPXopenField-P4-day1_ecephys.nwb: 2 issues
+2026-12-13 04:09:09,356 [    INFO] [40/56] sub-H4-3/sub-H4-3_ses-PPXopenField-H4-3-day2_ecephys.nwb: 1 issue
+2026-12-13 04:09:15,758 [    INFO] [41/56] sub-K4/sub-K4_ses-PPXopenField-K4-day2-optoSession_ecephys.nwb: 1 issue
+2026-12-13 04:09:20,865 [    INFO] [42/56] sub-P2/sub-P2_ses-PPXopenField-P2-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:21,031 [    INFO] [43/56] sub-JFC/sub-JFC_ses-PPXopenField-JFC-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:23,045 [    INFO] [44/56] sub-K4/sub-K4_ses-PPXopenField-K4-day4_ecephys.nwb: 1 issue
+2026-12-13 04:09:24,210 [    INFO] [45/56] sub-K4/sub-K4_ses-PPXopenField-K4-day2_ecephys.nwb: 1 issue
+2026-12-13 04:09:26,227 [    INFO] [46/56] sub-P2/sub-P2_ses-PPXopenField-P2-day2_ecephys.nwb: 1 issue
+2026-12-13 04:09:26,472 [    INFO] [47/56] sub-K4/sub-K4_ses-PPXopenField-K4-day3_ecephys.nwb: 1 issue
+2026-12-13 04:09:27,776 [    INFO] [48/56] sub-K4/sub-K4_ses-PPXopenField-K4-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:28,424 [    INFO] [49/56] sub-H0-2/sub-H0-2_ses-PPXopenField-H0-2-day2_ecephys.nwb: 1 issue
+2026-12-13 04:09:36,297 [    INFO] [50/56] sub-H0-2/sub-H0-2_ses-PPXopenField-H0-2-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:39,607 [    INFO] [51/56] sub-H0-2/sub-H0-2_ses-PPXopenField-H0-2-day4_ecephys.nwb: 1 issue
+2026-12-13 04:09:41,686 [    INFO] [52/56] sub-H0-2/sub-H0-2_ses-PPXopenField-H0-2-day3_ecephys.nwb: 1 issue
+2026-12-13 04:09:44,778 [    INFO] [53/56] sub-K1/sub-K1_ses-PPXopenField-K1-day2_ecephys.nwb: 1 issue
+2026-12-13 04:09:45,360 [    INFO] [54/56] sub-K1/sub-K1_ses-PPXopenField-K1-day3_ecephys.nwb: 1 issue
+2026-12-13 04:09:45,638 [    INFO] [55/56] sub-K1/sub-K1_ses-PPXopenField-K1-day4_ecephys.nwb: 1 issue
+2026-12-13 04:09:47,032 [    INFO] [56/56] sub-K1/sub-K1_ses-PPXopenField-K1-day1_ecephys.nwb: 1 issue
+2026-12-13 04:09:48,586 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 118
+By severity:
+  WARNING: 62
+  INFO: 56
+By validator:
+  nwbinspector: 62
+  dandi: 56
+By standard:
+  N/A: 62
+  DANDI-LAYOUT: 56
+2026-12-13 04:09:48,587 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.07.42Z-4065.log
+2026-12-13 04:09:49,324 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.09.49Z-18033.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
