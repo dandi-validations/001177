@@ -1,0 +1,179 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.8/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002435
+  name: striatum
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/DOID_14330
+  name: Parkinson's disease
+  schemaKey: Disorder
+- identifier: http://purl.obolibrary.org/obo/DOID_10937
+  name: impulse control disorder
+  schemaKey: Disorder
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_a4WdpQW5JYPH0
+  name: delay discounting
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a038
+  name: decision making
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_50070dce14554
+  name: impulsivity
+  schemaKey: GenericType
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Zhuang, Xiaowen; Lemak, Julia; Sridhar, Sadhana; Nelson, Alexandra B. (2026)
+  Abnormal Striatal Activity in a Mouse Model of Impulse Control Disorder in Parkinson’s
+  Disease (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001177/draft
+contributor:
+- awardNumber: R01 NS101354
+  identifier: https://ror.org/01s5ya894
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
+  awardNumber: PF-PRF-836910
+  email: xiaowen.Zhuang@ucsf.edu
+  identifier: 0000-0002-9064-4023
+  includeInCitation: true
+  name: Zhuang, Xiaowen
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
+  identifier: 0000-0003-4224-7805
+  includeInCitation: true
+  name: Lemak, Julia
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
+  identifier: 0000-0003-0041-3414
+  includeInCitation: true
+  name: Sridhar, Sadhana
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: PF-PRF-836910
+  identifier: https://ror.org/005aa3k38
+  includeInCitation: false
+  name: Parkinson’s Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: ASAP-020529
+  identifier: https://ror.org/03zj4c476
+  includeInCitation: false
+  name: Aligning Science Across Parkinson’s
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://parkinsonsroadmap.org/
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: alexandra.nelson@ucsf.edu
+  identifier: 0000-0002-9305-5662
+  includeInCitation: true
+  name: Nelson, Alexandra B.
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0003-1147-2954
+  includeInCitation: false
+  name: Tauffer, Luiz
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- identifier: https://ror.org/03arq3225
+  includeInCitation: false
+  name: Michael J. Fox Foundation for Parkinson's Research
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: PF-LAUNCH-1248418
+  identifier: https://ror.org/005aa3k38
+  includeInCitation: false
+  name: Parkinson's Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2024-08-21T06:52:49.369009+00:00'
+description: In this project, we studied cognitive behavior and striatal activity
+  in a mouse model of impulse control disorder in Parkinson’s disease in which we
+  administered the therapeutic dopamine D2/3R agonist, pramipexole. In food-deprived
+  mice treated with bilateral striatal saline (healthy control) or 6-OHDA (mouse model
+  of Parkinson’s Disease), we performed both open field locomotor assessments and
+  operant testing to assess a cognitive phenomenon called delay discounting (DD).
+  The operant box consisted of two (left and right) choice ports with beam breaks
+  for nosepokes, and a central reward port that delivered milk. In some sessions,
+  we administered pramipexole intraperitoneally prior to behavioral testing. In these
+  mice, we performed simultaneous optically-identified single-unit electrophysiology
+  using optrode arrays implanted in the dorsomedial striatum (DMS) of Drd1-Cre or
+  A2a-Cre mice that expressed Cre-dependent ChR2-eYFP. Electrophysiology recordings
+  were performed during either open field locomotor assessments or operant testing.
+  During each cognitive assessment session, behavior was monitored by video tracking
+  and/or operant box TTL events (nosepokes, cue lights, reward delivery, etc). During
+  each electrophysiology session, DMS voltage signals were acquired using a Blackrock
+  electrophysiology recording system. At the end of each session, blue light pulses
+  (473 nm laser) were delivered to the optrode array (100 msec, 1 Hz, 4000 pulses)
+  at a variety of light powers (0.5, 1, 2, 4 mW) by a lightweight patch cable. After
+  recording sessions, we performed manual spike sorting (Plexon Offline Sorter) to
+  isolate single units. We then aligned spiking activity to light pulses to identify
+  optically-labeled neurons, and aligned all single-unit activity (labeled or not)
+  to behavioral data.
+ethicsApproval: []
+id: DANDI:001177/draft
+identifier: DANDI:001177
+keywords:
+- delay discounting
+- impulsive decision-making
+- pramipexole
+- 6-OHDA lesion
+- dorsomedial striatum
+- optogenetics
+- single-unit electrophysiology
+- operant conditioning
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001177/versions/draft/assets/
+name: Abnormal Striatal Activity in a Mouse Model of Impulse Control Disorder in Parkinson’s
+  Disease
+protocol: []
+relatedResource:
+- identifier: 10.1093/brain/awaf312
+  name: Aberrant striatal firing mediates impulsive decision-making in a mouse model
+    of Parkinson's disease
+  relation: dcite:IsDescribedBy
+  repository: Brain
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1093/brain/awaf312
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.8
+studyTarget: []
+url: https://dandiarchive.org/dandiset/001177/draft
+version: draft
+wasGeneratedBy: []
